@@ -4,6 +4,9 @@
   "private": true,
   "type": "module",
   "description": "机场端 JichangD — 中文机场推荐与全平台网络连接知识门户",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "vitepress dev docs",
     "build": "vitepress build docs && node scripts/postbuild_seo_pagefind.mjs",
