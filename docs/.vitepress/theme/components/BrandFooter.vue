@@ -20,7 +20,7 @@ const { siteConfig } = useSiteData()
           专注中文机场推荐、六大设备平台代理指南、28 款客户端兼容性核验、套餐价格数据库、网络连接诊断及真实数据研究。
         </p>
         <div class="jd-footer-badges">
-          <span class="jd-dev-pill">开发阶段：indexable: false（本地预览）</span>
+          <span class="jd-dev-pill">公开访问就绪 · jichangd.homes</span>
           <a href="https://t.me/XXFF555333" target="_blank" rel="noopener noreferrer" class="jd-tg-link">
             Telegram：@XXFF555333
           </a>

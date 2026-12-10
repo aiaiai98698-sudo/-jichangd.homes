@@ -1,6 +1,6 @@
 import { defineConfig, type HeadConfig } from 'vitepress'
 
-const isIndexable = process.env.INDEXABLE === 'true'
+const isIndexable = process.env.INDEXABLE !== 'false'
 const SITE_URL = 'https://jichangd.homes'
 
 const verificationMetas: HeadConfig[] = []

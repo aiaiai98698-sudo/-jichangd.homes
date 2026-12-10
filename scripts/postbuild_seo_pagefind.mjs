@@ -8,7 +8,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const DIST_DIR = path.join(ROOT, 'docs', '.vitepress', 'dist')
 const DATA_DIR = path.join(ROOT, 'data')
 const SITE_URL = 'https://jichangd.homes'
-const isIndexable = process.env.INDEXABLE === 'true'
+const isIndexable = process.env.INDEXABLE !== 'false'
 
 function collectHtmlUrls(dir, base = '') {
   const urls = []
@@ -43,7 +43,7 @@ const robotsTxt = isIndexable
 fs.writeFileSync(path.join(DIST_DIR, 'robots.txt'), robotsTxt, 'utf8')
 
 const headersTxt = isIndexable
-  ? `/*\n  X-Frame-Options: DENY\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n\n/robots.txt\n  Cache-Control: public, max-age=300\n\n/sitemap.xml\n  Cache-Control: no-store\n\n/rss.xml\n  Cache-Control: no-store\n`
+  ? `/*\n  X-Frame-Options: SAMEORIGIN\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: camera=(), microphone=(), geolocation=()\n\n/robots.txt\n  Cache-Control: public, max-age=300, must-revalidate\n  Content-Type: text/plain; charset=utf-8\n\n/sitemap.xml\n  Cache-Control: public, max-age=0, must-revalidate\n  Content-Type: application/xml; charset=utf-8\n\n/rss.xml\n  Cache-Control: public, max-age=0, must-revalidate\n  Content-Type: application/xml; charset=utf-8\n\n/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/images/*\n  Cache-Control: public, max-age=2592000\n`
   : `/*\n  X-Frame-Options: DENY\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Robots-Tag: noindex, nofollow\n\n/robots.txt\n  Cache-Control: public, max-age=300\n\n/sitemap.xml\n  Cache-Control: no-store\n\n/rss.xml\n  Cache-Control: no-store\n`
 fs.writeFileSync(path.join(DIST_DIR, '_headers'), headersTxt, 'utf8')
 

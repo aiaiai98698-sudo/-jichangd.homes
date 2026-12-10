@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const DIST_DIR = path.join(ROOT, 'docs', '.vitepress', 'dist')
-const isIndexable = process.env.INDEXABLE === 'true'
+const isIndexable = process.env.INDEXABLE !== 'false'
 
 function walkHtml(dir) {
   const out = []

@@ -7,8 +7,8 @@ import { fileURLToPath } from 'node:url'
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const DIST_DIR = path.join(ROOT, 'docs', '.vitepress', 'dist')
 
-console.log('[prelaunch] Step 1/3: Building isolated production-candidate check (INDEXABLE=true)...')
-execSync('npm run build && npm run verify:seo', {
+console.log('[prelaunch] Step 1/3: Building default production build (indexable: true)...')
+execSync('npm run verify && npm run verify:prelaunch', {
   cwd: ROOT,
   stdio: 'inherit',
   env: { ...process.env, INDEXABLE: 'true' },
@@ -35,10 +35,15 @@ if (htaccess.includes('X-Robots-Tag') || !htaccess.includes('https://jichangd.ho
 }
 console.log(`[prelaunch] Production candidate verified: ${locs.length} unique Sitemap URLs, clean robots.txt & _headers.`)
 
-console.log('[prelaunch] Step 2/3: Restoring authorized local dev build (indexable=false)...')
+console.log('[prelaunch] Step 2/3: Checking INDEXABLE=false staging/preview safeguard...')
 execSync('npm run verify', {
   cwd: ROOT,
   stdio: 'inherit',
   env: { ...process.env, INDEXABLE: 'false' },
 })
-console.log('[prelaunch] Step 3/3: Completed cleanly (dev state restored).')
+console.log('[prelaunch] Step 3/3: Restoring default production build (indexable: true)...')
+execSync('npm run verify && npm run verify:prelaunch', {
+  cwd: ROOT,
+  stdio: 'inherit',
+  env: { ...process.env, INDEXABLE: 'true' },
+})

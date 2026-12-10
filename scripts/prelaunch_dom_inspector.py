@@ -18,7 +18,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DIST = os.path.join(ROOT, "docs", ".vitepress", "dist")
 DOCS = os.path.join(ROOT, "docs")
 SITE_URL = "https://jichangd.homes"
-INDEXABLE = os.environ.get("INDEXABLE") == "true"
+INDEXABLE = os.environ.get("INDEXABLE", "true").lower() != "false"
 
 FORBIDDEN_PATTERNS = [
     (r"jichangvpn\.club", "jichangvpn.club"),

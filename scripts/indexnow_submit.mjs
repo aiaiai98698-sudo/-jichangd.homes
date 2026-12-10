@@ -41,8 +41,8 @@ async function main() {
     return
   }
 
-  if (process.env.INDEXABLE !== 'true') {
-    throw new Error('Blocked: refusing live IndexNow submission while INDEXABLE !== "true".')
+  if (process.env.INDEXABLE === 'false') {
+    throw new Error('Blocked: refusing live IndexNow submission while INDEXABLE === "false".')
   }
   if (!key || !/^[a-zA-Z0-9-]{8,128}$/.test(key)) {
     throw new Error('Blocked: valid INDEXNOW_KEY environment variable is required.')

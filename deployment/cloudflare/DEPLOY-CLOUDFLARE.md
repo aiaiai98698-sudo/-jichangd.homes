@@ -1,7 +1,7 @@
-# Cloudflare Pages 备用部署说明
+# Cloudflare Pages 部署说明
 
-- **构建命令：** `npm run build`（生产公开上线授权后改为 `INDEXABLE=true npm run build`）
+- **构建命令：** `npm run build`（仓库现已默认启用 `indexable: true` 公开收录配置）
 - **构建输出目录：** `docs/.vitepress/dist`
 - **Node 版本：** `NODE_VERSION=22`（要求 `>= 20`）
-- **响应头配置：** `docs/public/_headers`（由构建脚本按 `INDEXABLE` 状态同步管理）
-- **待部署验证：** 尚未连接远程 Cloudflare Pages 项目，上线前需验证预览分支的 `noindex` 保护、404 状态码与 Pagefind 静态资源 MIME。
+- **响应头配置：** `docs/public/_headers`（生产默认含安全头、静态缓存与 `robots.txt`/`sitemap.xml` 规则，无 `X-Robots-Tag: noindex`）
+- **Preview 测试保护（可选）：** 如在预览分支或非主站域名构建时需暂时关闭收录，可在对应 Preview 环境设置环境变量 `INDEXABLE=false`。

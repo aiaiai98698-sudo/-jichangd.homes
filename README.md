@@ -13,7 +13,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
 [![Search](https://img.shields.io/badge/Pagefind-1.6.0-E4B45D?style=flat-square)](https://pagefind.app/)
 [![Domain](https://img.shields.io/badge/Domain-jichangd.homes-176B68?style=flat-square)](https://jichangd.homes)
-[![Indexable](https://img.shields.io/badge/Indexable-false%20(Dev%20Protected)-52686B?style=flat-square)](#%E7%B4%A2%E5%BC%95%E4%B8%8E%E5%8F%8C%E7%8E%AF%E5%A2%83%E9%83%A8%E7%BD%B2%E8%AF%B4%E6%98%8E)
+[![Indexable](https://img.shields.io/badge/Indexable-true%20(Production%20Ready)-176B68?style=flat-square)](#%E7%B4%A2%E5%BC%95%E4%B8%8E%E5%8F%8C%E7%8E%AF%E5%A2%83%E9%83%A8%E7%BD%B2%E8%AF%B4%E6%98%8E)
 [![Verified](https://img.shields.io/badge/Prelaunch%20QA-PASS%20(S%3D0%20A%3D0)-176B68?style=flat-square)](#%E6%9C%AC%E5%9C%B0%E9%AA%8C%E6%94%B6%E4%B8%8E%E8%B4%A8%E9%87%8F%E9%97%A8%E7%A6%81)
 
 [官方网站（正式规划域名）](https://jichangd.homes) · [Telegram 联系 `@XXFF555333`](https://t.me/XXFF555333) · [Prelaunch SEO 报告](reports/prelaunch-final-report.md) · [Site DNA](SITE-DNA.md)
@@ -118,11 +118,11 @@ npm run preview
 
 ## 索引与双环境部署说明
 
-- **当前开发保护状态（默认 `indexable: false`）**：
-  为遵循开发阶段保护要求，默认构建输出的 `robots.txt`（`Disallow: /`）、`_headers`（`X-Robots-Tag: noindex, nofollow`）、`.htaccess` 与全站 `<meta name="robots">` 均锁定禁止公网收录；`sitemap.xml` 为空 `<urlset>`。
-- **授权上线切换与部署（Apache 首选 / Cloudflare Pages 备用）**：
-  1. **Apache 静态部署**：运行 `INDEXABLE=true npm run build && INDEXABLE=true npm run verify:seo && INDEXABLE=true npm run verify:prelaunch`，[postbuild_seo_pagefind.mjs](scripts/postbuild_seo_pagefind.mjs) 会自动将 [deployment/apache/.htaccess.production](deployment/apache/.htaccess.production)（含 `HTTPS`/`non-www` 301、叶路由无斜杠 301 与真实 `404` 映射）及干净 `_headers`、`robots.txt`、97 条 `sitemap.xml` 输出至 `docs/.vitepress/dist/`。
-  2. **Cloudflare Pages 备用部署**：构建命令设为 `npm run build`，输出目录设为 `docs/.vitepress/dist`，环境变量注入 `INDEXABLE=true` 与 `NODE_VERSION=22`。
+- **默认生产收录就绪（`indexable: true`）**：
+  代码库默认构建即输出生产可用配置：`robots.txt` 为 `Allow: /` + `Sitemap: https://jichangd.homes/sitemap.xml`；`sitemap.xml` 包含 97 条规范 URL（自动排除 `/search/` 与 `404`）；`_headers` 与 `.htaccess` 不含 `X-Robots-Tag: noindex`。若仅部署预览分支或测试域，可通过注入环境变量 `INDEXABLE=false` 一键切换回禁收保护模式。
+- **部署平台（Apache 首选 / Cloudflare Pages）**：
+  1. **Cloudflare Pages 自动部署**：构建命令设为 `npm run build`，输出目录设为 `docs/.vitepress/dist`，环境变量配置 `NODE_VERSION=22` 即可直接触发生产索引构建。
+  2. **Apache 静态部署**：运行 `npm run build && npm run verify:seo && npm run verify:prelaunch`，[postbuild_seo_pagefind.mjs](scripts/postbuild_seo_pagefind.mjs) 会自动将 [deployment/apache/.htaccess.production](deployment/apache/.htaccess.production)（含 `HTTPS`/`non-www` 301、叶路由无斜杠 301 与真实 `404` 映射）写入 `docs/.vitepress/dist/`。
   3. **搜索平台接入准备**：支持通过构建环境变量 `GOOGLE_SITE_VERIFICATION`、`BING_SITE_VERIFICATION`、`BAIDU_SITE_VERIFICATION`、`SHENMA_SITE_VERIFICATION` 注入零占位符验证标签，并配备干跑优先脚本 [scripts/indexnow_submit.mjs](scripts/indexnow_submit.mjs)（详细上线操作见 [reports/search-platform-setup.md](reports/search-platform-setup.md)）。
 
 ---

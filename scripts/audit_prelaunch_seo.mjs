@@ -13,7 +13,7 @@ import { fileURLToPath } from 'node:url'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const REPORTS_DIR = path.join(ROOT, 'reports')
-const IS_INDEXABLE = process.env.INDEXABLE === 'true'
+const IS_INDEXABLE = process.env.INDEXABLE !== 'false'
 
 function getFreePort() {
   return new Promise((resolve, reject) => {
