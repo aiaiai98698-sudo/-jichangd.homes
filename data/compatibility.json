@@ -1,0 +1,446 @@
+[
+  {
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "mode": "dual_self_and_third_party",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "flclash": "untested",
+      "v2rayn": "untested"
+    },
+    "note": "资料记载提供自研客户端，并支持 Clash 与 Shadowrocket 第三方订阅导入；具体套餐与版本限制购买前核对。",
+    "source": "推广机场品牌清单 V2.2 / 总指令 §12",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "mode": "third_party_reported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "资料列Windows、macOS、iOS、Android、Linux及多设备在线；具体第三方订阅未确认",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "mode": "proprietary_primary",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "品牌具有专属客户端，第三方订阅兼容性资料未确认（未知）。",
+    "source": "推广机场品牌清单 V2.2 / 总指令 §12",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "mode": "unknown",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "原清单未统一明确具体订阅客户端名单",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "mode": "third_party_reported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "资料列自研客户端及第三方订阅，具体软件未列",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "mode": "third_party_reported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "品牌资料称不限设备，实际同时在线及第三方订阅条件未明",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "mode": "third_party_reported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "自研客户端与第三方客户端资料，具体软件未明确",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "mode": "third_party_reported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "资料列自研客户端与第三方订阅，具体软件支持待核对",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "mode": "proprietary_only",
+    "clients": {
+      "clash-verge-rev": "unsupported",
+      "shadowrocket": "unsupported",
+      "v2rayn": "unsupported",
+      "v2rayng": "unsupported"
+    },
+    "note": "品牌专属客户端方案，原资料明确记载不提供第三方订阅导入。",
+    "source": "推广机场品牌清单 V2.2 / 总指令 §12",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "mode": "unknown",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "品牌称不限设备同时连接；具体客户端及协议未明确",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "mode": "unknown",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "品牌称不限设备，具体客户端兼容名单未给出",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "mode": "third_party_reported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "自研客户端与第三方订阅；具体兼容软件需核对",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "mode": "conditional_third_party",
+    "clients": {
+      "clash-verge-rev": "conditional",
+      "shadowrocket": "conditional",
+      "v2rayn": "unknown"
+    },
+    "note": "原资料记录第三方客户端存在一次性订阅条件，不能推断全部月付套餐均支持第三方导入。",
+    "source": "推广机场品牌清单 V2.2 / 总指令 §12",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "mode": "third_party_reported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "定制客户端；具体通用订阅范围未明确",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "mode": "unknown_client",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "VIP 3台 / SVIP 5台 / 免费1台同时在线设备资料明确，但具体支持客户端与协议待核实。",
+    "source": "推广机场品牌清单 V2.2 / 总指令 §12",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "mode": "third_party_reported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "资料列Clash、Shadowrocket第三方订阅",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "mode": "third_party_reported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "详细正文为专属客户端；旧汇总第三方订阅说法不同",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "mode": "proprietary_primary",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "正文注明专属客户端且无订阅；其他宣传称不限客户端，需核对",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "mode": "unknown",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "使用方式未提供",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "mode": "proprietary_primary",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "专属客户端登录，不提供订阅链接",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "mode": "unknown",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "具体订阅格式及客户端清单未给出；品牌称不限设备",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "mode": "unknown",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "自研客户端，资料列四大系统及主流软路由；正文注明不提供订阅",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "mode": "third_party_supported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "资料记载支持第三方客户端，具体套餐限制需购前核对。",
+    "source": "推广机场品牌清单 V2.2 / 总指令 §12",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "mode": "proprietary_primary",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "专属客户端登录，不提供订阅链接",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "mode": "proprietary_primary",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "专属客户端，无订阅链接",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "mode": "third_party_reported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "自研客户端与第三方订阅；具体软件未知",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "mode": "third_party_reported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "自研客户端及第三方订阅，具体软件未知",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "mode": "third_party_reported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "自研客户端及第三方订阅资料，具体软件未给",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "mode": "third_party_reported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "自研客户端与第三方订阅，具体软件未知",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "mode": "third_party_reported",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "自研客户端及第三方订阅，具体软件未知",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "mode": "dual_self_and_third_party",
+    "clients": {
+      "clash-verge-rev": "vendor_reported",
+      "shadowrocket": "vendor_reported",
+      "v2rayn": "vendor_reported"
+    },
+    "note": "资料记载支持自研客户端与通用订阅双支持，具体订阅格式与版本仍需核对。",
+    "source": "推广机场品牌清单 V2.2 / 总指令 §12",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "mode": "unknown",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "当前客户端与订阅支持未知",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "mode": "unknown",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "客户端、设备与订阅未提供",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "mode": "unknown",
+    "clients": {
+      "clash-verge-rev": "unknown",
+      "shadowrocket": "unknown",
+      "v2rayn": "unknown"
+    },
+    "note": "具体客户端、协议、设备条件未给",
+    "source": "推广机场品牌清单 V2.2",
+    "updatedAt": "2026-12-10"
+  }
+]

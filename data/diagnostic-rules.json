@@ -1,0 +1,58 @@
+[
+  {
+    "id": "node_timeout",
+    "symptom": "全部或部分节点连接超时（Timeout / Ping 失败）",
+    "devices": ["windows", "macos", "android", "ios", "linux", "openwrt"],
+    "checks": [
+      {"step": "1. 核对本地系统时间", "purpose": "TLS、VMess/VLESS 等协议对时间偏差敏感（通常需误差在 30 秒内）。", "action": "开启系统自动对时并刷新节点列表。", "caution": "不要跳过时间校验直接判定节点失效。"},
+      {"step": "2. 检查套餐有效期与剩余流量", "purpose": "流量耗尽或到期常直接表现为全节点无响应或认证失败。", "action": "登录官网控制台确认在有效期与余量内。", "caution": "单次节点超时不能直接证明机场跑路。"},
+      {"step": "3. 更换本地网络与更新订阅", "purpose": "区分本地运营商 DNS/防火墙拦截与服务端节点端口变更。", "action": "尝试更新一次订阅，并在手机热点与家庭宽带间切换对比。", "caution": "不要短时间高频连续拉取订阅以免触发风控。"},
+      {"step": "4. 切换不同地区节点与协议", "purpose": "排查单个入口或特定端口波动。", "action": "从香港节点切换至新加坡/日本节点，确认是否个别节点维护。", "caution": "如全部入口失联，记录时间与提示再向官方客服核实。"}
+    ],
+    "relatedArticle": "/diagnostics/node-timeout"
+  },
+  {
+    "id": "subscription_failed",
+    "symptom": "订阅链接导入失败或无法更新（403 / 404 / 格式错误）",
+    "devices": ["windows", "macos", "android", "ios", "linux", "openwrt"],
+    "checks": [
+      {"step": "1. 核对品牌是否支持第三方订阅", "purpose": "部分品牌（如隐形人）仅提供专属客户端，不提供通用第三方订阅。", "action": "前往客户端兼容性查询页核对该品牌订阅策略。", "caution": "切勿将私人订阅链接粘贴到来源不明的在线转换站。"},
+      {"step": "2. 核对客户端与订阅格式匹配", "purpose": "Clash YAML、Shadowrocket URI 与 sing-box JSON 格式互不通用。", "action": "在官网面板选择对应客户端的专用导入按钮或格式参数。", "caution": "软件支持某种协议不代表能直接解析未经转换的异构订阅。"},
+      {"step": "3. 检查当前代理状态（循环依赖）", "purpose": "开启全局代理且节点失效时，更新订阅请求本身也会被卡死。", "action": "暂时关闭系统代理或切换到直连模式后再拉取订阅。", "caution": "若官网域名被本地 DNS 污染，需使用官方备用域名。"}
+    ],
+    "relatedArticle": "/diagnostics/subscription-failed"
+  },
+  {
+    "id": "client_wont_start",
+    "symptom": "客户端无法启动、安装不兼容或闪退",
+    "devices": ["windows", "macos", "android", "linux", "openwrt"],
+    "checks": [
+      {"step": "1. 核对 CPU 架构与系统版本", "purpose": "x64 与 ARM64（如 Apple Silicon Mac / ARM Windows）混装会导致无法运行。", "action": "核对设备架构后从官方 GitHub Release / App Store 重新下载。", "caution": "拒绝使用来历不明的第三方打包或破解版本。"},
+      {"step": "2. 检查残留进程与端口占用", "purpose": "旧版本或另一代理软件占用 7890/10808 端口导致内核启动失败。", "action": "彻底退出其他代理客户端，或在设置中更换混合端口。", "caution": "Windows 启用 TUN 失败时检查是否以管理员权限安装服务模式。"},
+      {"step": "3. 检查 macOS / Linux 权限", "purpose": "macOS 需在隐私与安全性中放行网络扩展；Linux 需确认 FUSE/AppImage 或内核权限。", "action": "按平台专题指南完成一次性权限授权。", "caution": "切勿盲目关闭全机系统完整性保护或执行未知脚本。"}
+    ],
+    "relatedArticle": "/devices/"
+  },
+  {
+    "id": "dns_or_proxy_mismatch",
+    "symptom": "客户端显示已连接，但网页打不开或部分应用不走代理",
+    "devices": ["windows", "macos", "android", "ios", "linux", "openwrt"],
+    "checks": [
+      {"step": "1. 区分系统代理与 TUN 模式", "purpose": "浏览器通常读取系统代理，而终端 CLI、桌面应用、UWP 或游戏常绕过系统代理。", "action": "需要全局接管非浏览器流量时切换至 TUN 虚拟网卡模式。", "caution": "不要同时在系统内开启两款软件的 TUN 模式。"},
+      {"step": "2. 检查本地 DNS 与 Fake-IP 缓存", "purpose": "DNS 污染或旧的 Fake-IP 缓存会导致域名解析异常。", "action": "刷新本地 DNS 缓存，关闭浏览器“安全 DNS(DoH)”冲突或核对客户端 DNS 分流。", "caution": "修改路由器 DNS 后记得重启客户端或清理设备网络租约。"},
+      {"step": "3. 排查目标应用自身限制", "purpose": "部分 AI 平台（如 ChatGPT/Claude/Gemini）或流媒体不仅看节点 IP，还校验账号地区、风控与浏览器缓存。", "action": "检查节点地区是否与目标服务支持地区一致，清理 Cookie 后重试。", "caution": "节点连通不等于账号资格或平台政策自动解锁。"}
+    ],
+    "relatedArticle": "/diagnostics/system-proxy-vs-tun"
+  },
+  {
+    "id": "unstable_or_slow",
+    "symptom": "连接频繁断开、延迟剧烈抖动或下载速度远低于预期",
+    "devices": ["windows", "macos", "android", "ios", "linux", "openwrt"],
+    "checks": [
+      {"step": "1. 排查流量倍率与限速规则", "purpose": "高倍率节点会加速消耗流量，部分入门档或免费档可能存在峰值带宽限制。", "action": "核对当前节点名称倍率标记与套餐带宽说明。", "caution": "标称 2.5Gbps 为节点端口上限，不等于单用户终端实测保证。"},
+      {"step": "2. 区分晚高峰拥塞与本地 Wi-Fi 干扰", "purpose": "20:00-23:30 跨境链路负载升高，或本地 2.4GHz Wi-Fi 信道干扰导致高抖动。", "action": "优先用有线网或 5GHz Wi-Fi 在不同时间窗口对比测试。", "caution": "单次测速截图仅代表当次条件，不代表全天稳定性。"},
+      {"step": "3. 检查路由器或双层代理冲突", "purpose": "软路由已开透明代理时，电脑/手机再开代理会产生双重转发与大幅降速。", "action": "在软路由网络下关闭终端本机代理客户端或将其加入旁路名单。", "caution": "调整 OpenWrt 规则前先备份当前配置。"}
+    ],
+    "relatedArticle": "/network/speedtest-metrics"
+  }
+]

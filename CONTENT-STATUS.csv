@@ -1,0 +1,85 @@
+entity_id,url,title,tier,status,updated_at,notes
+home,/,首页 D-Interface 工作台,S,已验收待QA,2026-12-10,不对称三段式
+recommend,/recommend/,综合机场推荐总览,A,已验收待QA,2026-12-10,15家商业序
+recommend-ranking,/recommend/ranking,机场商业与分周期榜单,A,已验收待QA,2026-12-10,商业与客观分离
+recommend-budget,/recommend/budget,低预算与年付专题,B,已验收待QA,2026-12-10,折算价辨析
+recommend-iepl,/recommend/iepl-iplc,IEPL/IPLC 专线专题,B,已验收待QA,2026-12-10,原理与局限
+recommend-clash,/recommend/clash-compatible,Clash 兼容机场研究,B,已验收待QA,2026-12-10,订阅权限分离
+recommend-vpn,/recommend/vpn-vs-airport,VPN 与机场区别,B,已验收待QA,2026-12-10,架构对照
+recommend-free,/recommend/free-airport-risks,免费机场风险解析,B,已验收待QA,2026-12-10,安全与风控
+devices-index,/devices/,六大设备平台中心,A,已验收待QA,2026-12-10,D-Device
+devices-win,/devices/windows,Windows 代理指南,A,已验收待QA,2026-12-10,x64/ARM64/TUN
+devices-mac,/devices/macos,macOS 代理指南,A,已验收待QA,2026-12-10,Apple Silicon
+devices-android,/devices/android,Android 代理指南,A,已验收待QA,2026-12-10,包名与后台
+devices-ios,/devices/ios,iPhone / iPad 指南,A,已验收待QA,2026-12-10,合规正版
+devices-linux,/devices/linux,Linux 代理指南,B,已验收待QA,2026-12-10,DEB/RPM/AppImage
+devices-openwrt,/devices/openwrt,OpenWrt 软路由指南,A,已验收待QA,2026-12-10,备份与fw4
+clients-index,/clients/,28 款客户端百科全库,S,已验收待QA,2026-12-10,D-Client
+clients-cvr,/clients/clash-verge-rev,Clash Verge Rev 指南,B,已验收待QA,2026-12-10,Mihomo
+clients-sr,/clients/shadowrocket,Shadowrocket 指南,B,已验收待QA,2026-12-10,App Store
+clients-v2rayn,/clients/v2rayn,v2rayN 指南,B,已验收待QA,2026-12-10,多核心
+clients-mihomo,/clients/mihomo-and-clash,Clash 与 Mihomo 演变,B,已验收待QA,2026-12-10,内核演变
+clients-sub,/clients/subscription-guide,订阅导入与格式解析,B,已验收待QA,2026-12-10,安全守则
+plans-index,/plans/,全站套餐价格数据库,A,已验收待QA,2026-12-10,243条套餐
+plans-ranking,/plans/ranking,分周期价格排行榜,A,已验收待QA,2026-12-10,同周期对照
+plans-yearly,/plans/yearly,年付机场研究,B,已验收待QA,2026-12-10,折算辨析
+plans-onetime,/plans/one-time,不限时一次性流量,B,已验收待QA,2026-12-10,不过期边界
+plans-calc,/plans/calculator-guide,成本计算口径说明,C,已验收待QA,2026-12-10,公式公开
+compat,/compatibility/,D-Compatibility 兼容性矩阵,A,已验收待QA,2026-12-10,交互+静态基表
+diag,/diagnostics/,D-Diagnostics 诊断工作台,A,已验收待QA,2026-12-10,本地规则排错
+diag-timeout,/diagnostics/node-timeout,节点超时排查,C,已验收待QA,2026-12-10,跑路区分
+diag-sub,/diagnostics/subscription-failed,订阅失败排查,C,已验收待QA,2026-12-10,403/404排查
+diag-tun,/diagnostics/system-proxy-vs-tun,系统代理与TUN差异,C,已验收待QA,2026-12-10,DNS与接管
+network-index,/network/,网络技术百科总览,A,已验收待QA,2026-12-10,原理示意
+network-lines,/network/lines-iepl-iplc-bgp,IEPL/IPLC/BGP 线路,B,已验收待QA,2026-12-10,架构差异
+network-proto,/network/protocols-vless-trojan-ss-hy2,代理协议解析,B,已验收待QA,2026-12-10,协议特性
+network-ip,/network/ip-types-and-regions,IP 属性与地区,B,已验收待QA,2026-12-10,原生/住宅/机房
+network-speed,/network/speedtest-metrics,测速指标与晚高峰,B,已验收待QA,2026-12-10,MB/s与Mbps
+ai-index,/ai/,AI 工具知识库（45款）,A,已验收待QA,2026-12-10,8大分类
+ai-cmp,/ai/assistants-comparison,AI 对话助手比较,B,已验收待QA,2026-12-10,同题对比
+ai-code,/ai/coding-tools,AI 编程开发工具,B,已验收待QA,2026-12-10,IDE与CLI
+ai-conn,/ai/connectivity-and-limits,AI 连接与额度排查,C,已验收待QA,2026-12-10,会员vsAPI
+res-index,/resources/,免费资源中心（48项）,A,已验收待QA,2026-12-10,8大分类
+res-oss,/resources/open-source-and-free-tiers,开源与免费授权辨析,C,已验收待QA,2026-12-10,合规授权
+toolkit,/toolkit/,D-Toolkit 工具资源中心,B,已验收待QA,2026-12-10,工具导航
+compare,/compare/,D-Compare 对比与计算,A,已验收待QA,2026-12-10,多品牌+算式
+lab,/lab/,D-Lab 数据实验室,A,已验收待QA,2026-12-10,23张截图+图表
+evidence,/evidence/,事实证据中心,B,已验收待QA,2026-12-10,冲突与校验
+intel,/intel/,消费风险情报,B,已验收待QA,2026-12-10,历史与避坑
+offers,/offers/,机场转达优惠汇总,B,已验收待QA,2026-12-10,15家推广入口
+reviews,/reviews/,品牌评测聚合,B,已验收待QA,2026-12-10,评测汇总
+search,/search/,Pagefind 全站搜索,B,已验收待QA,2026-12-10,双引擎检索
+guangsuyun,/brands/guangsuyun,光速云品牌评测,S,已验收待QA,2026-12-10,34品牌之一
+twilight,/brands/twilight,暮光加速品牌评测,A,已验收待QA,2026-12-10,34品牌之一
+flycat,/brands/flycat,飞猫云品牌评测,A,已验收待QA,2026-12-10,34品牌之一
+breezenet,/brands/breezenet,微风网络品牌评测,A,已验收待QA,2026-12-10,34品牌之一
+dalaoyun,/brands/dalaoyun,大佬云品牌评测,A,已验收待QA,2026-12-10,34品牌之一
+xingdaomeng,/brands/xingdaomeng,星岛梦品牌评测,A,已验收待QA,2026-12-10,34品牌之一
+jilianyun,/brands/jilianyun,极连云品牌评测,A,已验收待QA,2026-12-10,34品牌之一
+speedworld,/brands/speedworld,速界品牌评测,A,已验收待QA,2026-12-10,34品牌之一
+invisible,/brands/invisible,隐形人品牌评测,A,已验收待QA,2026-12-10,34品牌之一
+u1s1,/brands/u1s1,U1S1品牌评测,A,已验收待QA,2026-12-10,34品牌之一
+weitu,/brands/weitu,唯兔云品牌评测,A,已验收待QA,2026-12-10,34品牌之一
+guangnianti,/brands/guangnianti,光年梯品牌评测,A,已验收待QA,2026-12-10,34品牌之一
+kuaili,/brands/kuaili,快狸品牌评测,A,已验收待QA,2026-12-10,34品牌之一
+ermaoyun,/brands/ermaoyun,二猫云品牌评测,A,已验收待QA,2026-12-10,34品牌之一
+roxi,/brands/roxi,Roxi品牌评测,A,已验收待QA,2026-12-10,34品牌之一
+xiaoming-cloud,/brands/xiaoming-cloud,小明 Cloud品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+worryfree,/brands/worryfree,无忧链接品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+firefly,/brands/firefly,Firefly品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+yuzoucloud,/brands/yuzoucloud,宇宙云品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+civetnet,/brands/civetnet,灵猫网络品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+yifanyun,/brands/yifanyun,一翻云品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+sogoyun,/brands/sogoyun,SOGO云品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+kexinyun,/brands/kexinyun,可信云品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+flashleap,/brands/flashleap,闪跃品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+globalcloud,/brands/globalcloud,全球云品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+shandianshu,/brands/shandianshu,闪电鼠品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+yunjiexian,/brands/yunjiexian,云界线品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+liulianyun,/brands/liulianyun,榴莲云品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+shenxing,/brands/shenxing,神行加速品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+huanqiuti,/brands/huanqiuti,环球梯品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+tiziyun,/brands/tiziyun,梯子云品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+lingdongcloud,/brands/lingdongcloud,灵动云品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+wavenet,/brands/wavenet,浪网品牌评测,B,已验收待QA,2026-12-10,34品牌之一
+edgenova,/brands/edgenova,边缘节点品牌评测,B,已验收待QA,2026-12-10,34品牌之一

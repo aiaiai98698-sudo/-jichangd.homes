@@ -1,0 +1,27 @@
+{
+  "name": "jichangd-homes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "机场端 JichangD — 中文机场推荐与全平台网络连接知识门户",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs && node scripts/postbuild_seo_pagefind.mjs",
+    "preview": "vitepress preview docs --port 4173",
+    "typecheck": "tsc --noEmit",
+    "verify:data": "node scripts/verify_data.mjs",
+    "verify:seo": "node scripts/audit_seo.mjs",
+    "verify:prelaunch": "node scripts/audit_prelaunch_seo.mjs",
+    "verify:playwright": "node scripts/audit_playwright.mjs",
+    "verify:prod-candidate": "node scripts/verify_prod_candidate.mjs",
+    "verify": "npm run typecheck && npm run verify:data && npm run build && npm run verify:seo"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "pagefind": "^1.3.0",
+    "playwright": "^1.50.0",
+    "typescript": "^5.7.3",
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  }
+}

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F8FAF8"/>
+  <rect x="36" y="36" width="1128" height="558" rx="24" fill="#FFFFFF" stroke="#D7E4DF" stroke-width="2"/>
+  <rect x="84" y="96" width="76" height="76" rx="18" fill="#176B68"/>
+  <path d="M104 115H122C134 115 142 123 142 134C142 145 134 153 122 153H104V115Z" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M104 134H125" stroke="#E4B45D" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="128" cy="134" r="4.5" fill="#E4B45D"/>
+  <text x="184" y="132" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="40" font-weight="700" fill="#192D32">机场端 JichangD</text>
+  <text x="184" y="166" font-family="ui-monospace, monospace" font-size="20" font-weight="600" letter-spacing="2" fill="#176B68">DEVICE · DISCOVERY · DIAGNOSTICS · DATA</text>
+  <text x="84" y="264" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="44" font-weight="700" fill="#192D32">从每一台设备，连接更广阔的世界</text>
+  <text x="84" y="326" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="25" fill="#52686B">机场推荐 · 客户端指南 · 套餐评测 · 兼容性核验 · 网络诊断 · 数据实验室</text>
+  <rect x="84" y="392" width="1032" height="126" rx="16" fill="#101827"/>
+  <text x="120" y="446" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="24" font-weight="600" fill="#F1F5F9">D-Interface 多终端科技工作台 · jichangd.homes</text>
+  <text x="120" y="488" font-family="ui-monospace, monospace" font-size="18" fill="#B3C0D1">34 机场品牌档案 · 28 全平台客户端 · 45 AI工具 · 48 免费资源 · 23 原始测试证据</text>
+</svg>

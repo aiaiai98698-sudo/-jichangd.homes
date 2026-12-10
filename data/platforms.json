@@ -1,0 +1,68 @@
+[
+  {
+    "id": "windows",
+    "name": "Windows",
+    "shortName": "Windows",
+    "canonicalUrl": "/devices/windows",
+    "architectures": ["x64", "ARM64"],
+    "recommendedClients": ["clash-verge-rev", "v2rayn", "flclash", "clash-mi", "hiddify", "karing", "clash-party"],
+    "proxyModes": ["系统代理 (System Proxy)", "TUN 虚拟网卡模式"],
+    "keyChecks": ["安装对应 x64 / ARM64 架构版本", "区分系统代理与 TUN 驱动权限", "核对客户端与机场订阅格式匹配"],
+    "summary": "桌面端主流平台，重点关注 Clash Verge Rev、v2rayN、FlClash 等内核支持、系统代理与 TUN 接管条件。"
+  },
+  {
+    "id": "macos",
+    "name": "macOS",
+    "shortName": "macOS",
+    "canonicalUrl": "/devices/macos",
+    "architectures": ["Apple Silicon (arm64)", "Intel (x86_64)", "Universal"],
+    "recommendedClients": ["clash-verge-rev", "surge-mac", "stash", "flclash", "sing-box-macos", "hiddify"],
+    "proxyModes": ["系统代理", "Network Extension / TUN 增强模式"],
+    "keyChecks": ["优先匹配 Apple Silicon 或 Universal 安装包", "首次启用增强模式需授权系统网络扩展权限", "排查本地代理端口与浏览器扩展冲突"],
+    "summary": "涵盖 Apple Silicon 与 Intel 架构，重点对比 Clash Verge Rev、Surge Mac、Stash、sing-box 的授权与系统扩展机制。"
+  },
+  {
+    "id": "android",
+    "name": "Android",
+    "shortName": "Android",
+    "canonicalUrl": "/devices/android",
+    "architectures": ["arm64-v8a", "armeabi-v7a", "x86_64"],
+    "recommendedClients": ["v2rayng", "flclash", "clash-mi", "clash-meta-for-android", "nekobox-android", "hiddify", "karing", "sing-box-android"],
+    "proxyModes": ["Android VpnService 接管"],
+    "keyChecks": ["核对官方 GitHub/Google Play 包名，避免来源不明安装包", "允许后台保活与关闭激进省电策略", "注意本地 VPN 槽位同时只能运行一个代理应用"],
+    "summary": "移动端开放生态，需重点核验包名与官方发行渠道，合理设置后台保活与分应用代理。"
+  },
+  {
+    "id": "ios",
+    "name": "iPhone / iPad (iOS / iPadOS)",
+    "shortName": "iPhone / iPad",
+    "canonicalUrl": "/devices/ios",
+    "architectures": ["arm64 (Apple Silicon)"],
+    "recommendedClients": ["shadowrocket", "stash", "quantumult-x", "surge-ios", "sing-box-ios", "streisand", "potatso", "oneclick"],
+    "proxyModes": ["NEPacketTunnelProvider (iOS VPN 扩展)"],
+    "keyChecks": ["仅通过官方 App Store 正规购买/安装，不使用共享账号或破解包", "确认 iOS 系统最低版本与软件授权费用", "核对机场是否提供 Shadowrocket / Stash / Quantumult X 对应订阅"],
+    "summary": "苹果移动端需通过官方 App Store 获取合规应用，重点对比 Shadowrocket、Stash、Quantumult X 与 Surge 5 的订阅格式与规则引擎。"
+  },
+  {
+    "id": "linux",
+    "name": "Linux",
+    "shortName": "Linux",
+    "canonicalUrl": "/devices/linux",
+    "architectures": ["x86_64 (amd64)", "aarch64 (arm64)"],
+    "recommendedClients": ["clash-verge-rev", "v2raya", "flclash", "clash-nyanpasu", "sing-box-desktop", "hiddify"],
+    "proxyModes": ["环境变量 (http_proxy/https_proxy)", "桌面环境系统代理", "TUN / nftables / iptables"],
+    "keyChecks": ["匹配发行版包格式（DEB / RPM / AppImage）与 glibc 依赖", "终端 CLI 工具常需显式配置环境变量或启用 TUN", "注意 systemd 服务权限与 DNS 解析接管"],
+    "summary": "面向 Ubuntu / Debian / Arch 等开发者与服务器环境，覆盖 DEB/RPM/AppImage 安装、v2rayA Web 管理与终端代理配置。"
+  },
+  {
+    "id": "openwrt",
+    "name": "OpenWrt 软路由",
+    "shortName": "OpenWrt",
+    "canonicalUrl": "/devices/openwrt",
+    "architectures": ["x86_64", "aarch64", "mips", "armv7"],
+    "recommendedClients": ["openclash", "passwall2", "nikki", "homeproxy"],
+    "proxyModes": ["透明代理 (TProxy / Redirect / TUN)", "Fake-IP / Redir-Host DNS"],
+    "keyChecks": ["严格核对路由器 CPU 架构、OpenWrt 版本与防火墙后端（fw3/fw4）", "操作前备份配置与保留应急回滚入口", "不盲目执行来源不明的一键远程脚本"],
+    "summary": "路由器网关级代理方案，重点区分 OpenClash、PassWall2、Nikki 与 HomeProxy 的内核、fw4 兼容及备份回滚规范。"
+  }
+]

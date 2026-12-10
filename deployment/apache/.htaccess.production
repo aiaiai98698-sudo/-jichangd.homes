@@ -1,0 +1,51 @@
+# Apache Static Deployment Configuration for jichangd.homes (Production Indexable Candidate)
+DirectoryIndex index.html
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Enforce HTTPS and canonical non-www host in production
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} ^www\.jichangd\.homes$ [NC]
+  RewriteRule ^ https://jichangd.homes%{REQUEST_URI} [R=301,L]
+
+  # Canonicalize trailing slash on leaf HTML routes (/brands/guangsuyun/ -> /brands/guangsuyun)
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  # Serve cleanUrls: map /path to /path.html without rewriting unknown URLs to 200
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+)$ $1.html [L]
+</IfModule>
+
+ErrorDocument 404 /404.html
+
+<IfModule mod_mime.c>
+  AddType application/javascript .js .mjs
+  AddType application/wasm .wasm
+  AddType image/svg+xml .svg
+  AddType image/png .png
+  AddType application/xml .xml
+  AddType application/rss+xml .rss
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json image/svg+xml application/xml
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "DENY"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+
+  <FilesMatch "\.(xml|txt)$">
+    Header set Cache-Control "no-store, must-revalidate"
+  </FilesMatch>
+  <FilesMatch "\.(css|js|svg|png|jpg|webp|woff2)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+</IfModule>

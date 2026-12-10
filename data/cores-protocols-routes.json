@@ -1,0 +1,21 @@
+{
+  "routes": [
+    {"id": "iepl", "name": "IEPL 国际以太网专线", "layer": "传输专线", "summary": "点对点二层专线传输，物理路径可控度高于普通公网，但实际体验仍受端到端节点负载、并发与落地质量影响。"},
+    {"id": "iplc", "name": "IPLC 国际专线", "layer": "传输专线", "summary": "国际私有租用线路，传统上用于企业跨国互联；部分机场高阶套餐标注采用 IPLC，需区分是否全节点覆盖。"},
+    {"id": "bgp", "name": "BGP 多线智能路由", "layer": "路由调度", "summary": "通过多运营商 ASN 互联动态选择较优入口路径，常用于中转服务器入口优化，不属于独立跨国物理专线。"},
+    {"id": "transit", "name": "中转线路（国内入口转发）", "layer": "转发架构", "summary": "用户先连接国内机房入口，再经骨干或专线转发至海外落地节点，旨在降低直连丢包与波动。"},
+    {"id": "direct", "name": "公网直连", "layer": "公网传输", "summary": "客户端直接连接海外落地服务器，成本最低，但晚高峰跨境拥塞和运营商波动风险较高。"}
+  ],
+  "protocols": [
+    {"id": "vless", "name": "VLESS", "layer": "传输协议", "summary": "Xray / sing-box 等现代内核常用的轻量无状态代理协议，常与 TLS / XTLS Reality 搭配使用。"},
+    {"id": "trojan", "name": "Trojan", "layer": "传输协议", "summary": "基于标准 TLS 封装模拟 HTTPS 特征的代理协议，客户端与订阅生态兼容性成熟。"},
+    {"id": "shadowsocks", "name": "Shadowsocks (SS / AEAD / 2022)", "layer": "传输协议", "summary": "历史悠久且性能开销低的加密代理协议，目前常见于专线中转场景或 Shadowsocks-2022 现代加密版本。"},
+    {"id": "hysteria2", "name": "Hysteria 2", "layer": "传输协议", "summary": "基于 QUIC / UDP 的拥塞控制协议，在高丢包或跨洲长距离链路下吞吐表现突出，需注意部分网络对 UDP 的限制。"},
+    {"id": "anytls", "name": "AnyTLS", "layer": "传输协议", "summary": "部分现代客户端与机场开始试用的 TLS 会话复用协议，客户端支持需核对最新内核版本。"}
+  ],
+  "cores": [
+    {"id": "mihomo", "name": "Mihomo (Clash.Meta)", "summary": "Clash 原版停更后社区持续演进的主力开源内核，支持 VLESS、Hysteria 2、AnyTLS、Sniffer 与现代规则集。"},
+    {"id": "sing-box", "name": "sing-box", "summary": "模块化通用代理内核，跨平台统一支持多入站/出站协议、TUN 与精细路由规则。"},
+    {"id": "xray-core", "name": "Xray-core", "summary": "V2Ray 生态延伸出的高性能内核，VLESS 与 Reality 协议的核心推动者。"}
+  ]
+}

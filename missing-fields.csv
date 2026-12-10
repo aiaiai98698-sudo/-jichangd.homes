@@ -1,0 +1,81 @@
+entity_type,entity_id,brand_name,missing_field,current_status,notes,next_action
+brand,twilight,暮光加速,protocols,unknown,源文本未明确披露全部传输协议,需官网技术文档核对
+evidence,twilight,暮光加速,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+compatibility,flycat,飞猫云,client_and_subscription,proprietary_primary,品牌具有专属客户端，第三方订阅兼容性资料未确认（未知）。,需核实第三方订阅支持状态
+brand,flycat,飞猫云,protocols,unknown,源文本未明确披露全部传输协议,需官网技术文档核对
+compatibility,breezenet,微风网络,client_and_subscription,unknown,原清单未统一明确具体订阅客户端名单,需核实第三方订阅支持状态
+evidence,breezenet,微风网络,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+brand,dalaoyun,大佬云,yearly_or_full_price,missing_total_price,仅录折算月价或摘要，缺完整结账总额,需官网实查结账金额
+evidence,dalaoyun,大佬云,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+brand,xingdaomeng,星岛梦,protocols,unknown,源文本未明确披露全部传输协议,需官网技术文档核对
+brand,jilianyun,极连云,yearly_or_full_price,missing_total_price,仅录折算月价或摘要，缺完整结账总额,需官网实查结账金额
+brand,jilianyun,极连云,protocols,unknown,源文本未明确披露全部传输协议,需官网技术文档核对
+brand,speedworld,速界,yearly_or_full_price,missing_total_price,仅录折算月价或摘要，缺完整结账总额,需官网实查结账金额
+brand,invisible,隐形人,protocols,unknown,源文本未明确披露全部传输协议,需官网技术文档核对
+evidence,invisible,隐形人,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+compatibility,u1s1,U1S1,client_and_subscription,unknown,品牌称不限设备同时连接；具体客户端及协议未明确,需核实第三方订阅支持状态
+brand,u1s1,U1S1,protocols,unknown,源文本未明确披露全部传输协议,需官网技术文档核对
+compatibility,weitu,唯兔云,client_and_subscription,unknown,品牌称不限设备，具体客户端兼容名单未给出,需核实第三方订阅支持状态
+brand,guangnianti,光年梯,yearly_or_full_price,missing_total_price,仅录折算月价或摘要，缺完整结账总额,需官网实查结账金额
+compatibility,roxi,Roxi,client_and_subscription,unknown_client,VIP 3台 / SVIP 5台 / 免费1台同时在线设备资料明确，但具体支持客户端与协议待核实。,需核实第三方订阅支持状态
+brand,roxi,Roxi,protocols,unknown,源文本未明确披露全部传输协议,需官网技术文档核对
+evidence,roxi,Roxi,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+evidence,xiaoming-cloud,小明 Cloud,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+brand,worryfree,无忧链接,protocols,unknown,源文本未明确披露全部传输协议,需官网技术文档核对
+compatibility,firefly,Firefly,client_and_subscription,proprietary_primary,正文注明专属客户端且无订阅；其他宣传称不限客户端，需核对,需核实第三方订阅支持状态
+evidence,firefly,Firefly,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+brand,yuzoucloud,宇宙云,yearly_or_full_price,missing_total_price,仅录折算月价或摘要，缺完整结账总额,需官网实查结账金额
+compatibility,yuzoucloud,宇宙云,client_and_subscription,unknown,使用方式未提供,需核实第三方订阅支持状态
+compatibility,civetnet,灵猫网络,client_and_subscription,proprietary_primary,专属客户端登录，不提供订阅链接,需核实第三方订阅支持状态
+brand,civetnet,灵猫网络,protocols,unknown,源文本未明确披露全部传输协议,需官网技术文档核对
+compatibility,yifanyun,一翻云,client_and_subscription,unknown,具体订阅格式及客户端清单未给出；品牌称不限设备,需核实第三方订阅支持状态
+compatibility,sogoyun,SOGO云,client_and_subscription,unknown,自研客户端，资料列四大系统及主流软路由；正文注明不提供订阅,需核实第三方订阅支持状态
+brand,kexinyun,可信云,yearly_or_full_price,missing_total_price,仅录折算月价或摘要，缺完整结账总额,需官网实查结账金额
+compatibility,flashleap,闪跃,client_and_subscription,proprietary_primary,专属客户端登录，不提供订阅链接,需核实第三方订阅支持状态
+brand,flashleap,闪跃,protocols,unknown,源文本未明确披露全部传输协议,需官网技术文档核对
+evidence,flashleap,闪跃,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+compatibility,globalcloud,全球云,client_and_subscription,proprietary_primary,专属客户端，无订阅链接,需核实第三方订阅支持状态
+brand,shandianshu,闪电鼠,yearly_or_full_price,missing_total_price,仅录折算月价或摘要，缺完整结账总额,需官网实查结账金额
+evidence,shandianshu,闪电鼠,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+brand,yunjiexian,云界线,yearly_or_full_price,missing_total_price,仅录折算月价或摘要，缺完整结账总额,需官网实查结账金额
+evidence,yunjiexian,云界线,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+brand,liulianyun,榴莲云,yearly_or_full_price,missing_total_price,仅录折算月价或摘要，缺完整结账总额,需官网实查结账金额
+brand,liulianyun,榴莲云,protocols,unknown,源文本未明确披露全部传输协议,需官网技术文档核对
+evidence,liulianyun,榴莲云,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+brand,shenxing,神行加速,yearly_or_full_price,missing_total_price,仅录折算月价或摘要，缺完整结账总额,需官网实查结账金额
+evidence,shenxing,神行加速,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+brand,huanqiuti,环球梯,yearly_or_full_price,missing_total_price,仅录折算月价或摘要，缺完整结账总额,需官网实查结账金额
+evidence,huanqiuti,环球梯,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+brand,tiziyun,梯子云,yearly_or_full_price,missing_total_price,仅录折算月价或摘要，缺完整结账总额,需官网实查结账金额
+evidence,tiziyun,梯子云,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+compatibility,lingdongcloud,灵动云,client_and_subscription,unknown,当前客户端与订阅支持未知,需核实第三方订阅支持状态
+evidence,lingdongcloud,灵动云,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+compatibility,wavenet,浪网,client_and_subscription,unknown,客户端、设备与订阅未提供,需核实第三方订阅支持状态
+brand,wavenet,浪网,protocols,unknown,源文本未明确披露全部传输协议,需官网技术文档核对
+evidence,wavenet,浪网,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+compatibility,edgenova,边缘节点,client_and_subscription,unknown,具体客户端、协议、设备条件未给,需核实第三方订阅支持状态
+brand,edgenova,边缘节点,protocols,unknown,源文本未明确披露全部传输协议,需官网技术文档核对
+evidence,edgenova,边缘节点,speedtest_screenshot,not_tested,暂无独立实测或用户截图,待统一测试环境补测
+evidence,ev-speedtest-sogoyun-20260811,SOGO云,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-u1s1-20260811,U1S1,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-ermaoyun-20260811,二猫云,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-flycat-20260811,飞猫云,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-guangnianti-20260811,光年梯,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-guangsuyun-20260811,光速云,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-jilianyun-20260811,极连云,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-kexinyun-20260811,可信云,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-kuaili-20260811,快狸,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-civetnet-20260811,灵猫网络,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-globalcloud-20260811,全球云,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-speedworld-20260811,速界,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-weitu-20260811,唯兔云,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-xingdaomeng-20260811,星岛梦,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-yifanyun-20260811,一翻云,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-speedtest-yuzoucloud-20260811,宇宙云,reviewStatus,explicit-in-image,single-day snapshot; brands tested at different times,发布前人工复核日期与归属
+evidence,ev-worryfree-20260718-1,无忧链接,reviewStatus,filename-matched-unbranded-in-image,图面未印刷品牌名称，由文件名归档; 2026-07-18 单次试验性测试结果，不代表长期稳定性,发布前人工复核日期与归属
+evidence,ev-worryfree-20260718-2,无忧链接,reviewStatus,filename-matched-unbranded-in-image,图面未印刷品牌名称，由文件名归档; 2026-07-18 单次试验性测试结果，不代表长期稳定性,发布前人工复核日期与归属
+evidence,ev-gsy-2026-08-19-ss-ct,光速云,reviewStatus,node-list-matched-pending-verification,图面未直接印刷品牌名称; 单次测试结果不代表长期稳定性、所有节点或未来可用性,发布前人工复核日期与归属
+evidence,ev-gsy-2026-08-19-ss-cmcc,光速云,reviewStatus,node-list-matched-pending-verification,图面未直接印刷品牌名称; 单次测试结果不代表长期稳定性、所有节点或未来可用性,发布前人工复核日期与归属
+evidence,ev-gsy-2026-08-19-ss-cu,光速云,reviewStatus,node-list-matched-pending-verification,图面未直接印刷品牌名称; 单次测试结果不代表长期稳定性、所有节点或未来可用性,发布前人工复核日期与归属
+evidence,ev-gsy-2026-08-19-vless-media-unverified,光速云,reviewStatus,unbranded-different-node-set-pending-verification,图面未直接印刷品牌名称; 单次测试结果不代表长期稳定性、所有节点或未来可用性,发布前人工复核日期与归属
+evidence,ev-gsy-2026-08-19-vless-speed-unverified,光速云,reviewStatus,unbranded-different-node-set-pending-verification,图面未直接印刷品牌名称; 单次测试结果不代表长期稳定性、所有节点或未来可用性,发布前人工复核日期与归属

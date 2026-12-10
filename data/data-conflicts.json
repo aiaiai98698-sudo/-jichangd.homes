@@ -1,0 +1,20 @@
+[
+  {
+    "id": "conflict-guangsuyun-plan-count",
+    "entityId": "guangsuyun",
+    "field": "plans",
+    "issue": "《主推光速云品牌信息.txt》重点列出4档套餐（147元永久版、轻量版99元/年、极速版25元/月、定制版680元/月）；《推广机场品牌清单 V2.2》及总指令§09.1完整记录7档套餐（含流光版34元、量子版68元、无界版138元）。网站完整保留7档，并在首页固定展示指定4档。",
+    "rawValue": "4 plans vs 7 plans",
+    "resolvedValue": "7 plans retained in full; 4 fixed cards on homepage",
+    "severity": "info"
+  },
+  {
+    "id": "conflict-kuaili-url-typo",
+    "entityId": "kuaili",
+    "field": "affiliateUrl",
+    "issue": "原始资料中存在重复协议头 https://https:// 拼写错误，已规范化为单协议头并在审计中登记。",
+    "rawValue": "https://https://work.kuailicloud.cc/#/?code=AiqyM8oG",
+    "resolvedValue": "https://work.kuailicloud.cc/#/?code=AiqyM8oG",
+    "severity": "medium"
+  }
+]

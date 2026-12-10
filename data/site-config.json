@@ -1,0 +1,28 @@
+{
+  "brandZh": "机场端",
+  "brandEn": "JichangD",
+  "domain": "https://jichangd.homes",
+  "primaryBrandId": "guangsuyun",
+  "primaryBrandName": "光速云",
+  "slogan": "从每一台设备，连接更广阔的世界。",
+  "subtitle": "机场推荐、客户端指南、套餐评测与网络连接研究。",
+  "concept": "Device · Discovery · Diagnostics · Data",
+  "telegramHandle": "@XXFF555333",
+  "telegramUrl": "https://t.me/XXFF555333",
+  "indexable": false,
+  "buildStats": {
+    "brandCount": 34,
+    "featuredBrandCount": 15,
+    "otherBrandCount": 19,
+    "rawPriceRowCount": 231,
+    "normalizedPlanCount": 243,
+    "clientCount": 28,
+    "aiToolCount": 45,
+    "freeResourceCount": 48,
+    "evidenceScreenshotCount": 23,
+    "candidateKeywordRows": 2268,
+    "uniqueCandidateKeywords": 2247,
+    "rawQaCount": 567,
+    "compatibilityBrandCount": 34
+  }
+}
